@@ -1,0 +1,14 @@
+# Fotos originais em alta resolução (substituídas pelas versões .jpg otimizadas)
+img/Branco 1.png
+img/Branco 2.png
+img/Branco 3.png
+img/Branco 4.png
+img/Branco 5.png
+img/Logomarca.png
+
+# Sessões do companheiro visual de brainstorming (superpowers)
+.superpowers/
+
+# OS
+.DS_Store
+Thumbs.db

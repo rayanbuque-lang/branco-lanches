@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Branco Lanches — O Sabor É Aqui | Tupã-SP</title>
+  <meta name="description" content="Há mais de duas décadas, a Branco Lanches é o point de Tupã: lanches generosos, porções, batata recheada e ambiente família. Peça pelo Delivery Much." />
+  <!-- FASE DEMO (Netlify): impede o Google de indexar a URL temporária.
+       Quando o domínio final (brancolanches.com.br) for configurado,
+       troque para "index, follow" e atualize o canonical abaixo. -->
+  <meta name="robots" content="noindex, nofollow" />
+  <link rel="canonical" href="https://www.brancolanches.com.br/" />
+
+  <meta name="theme-color" content="#14100D" />
+  <link rel="icon" type="image/jpeg" href="img/Logomarca.jpg" />
+  <link rel="apple-touch-icon" href="img/Logomarca.jpg" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="restaurant" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:site_name" content="Branco Lanches" />
+  <meta property="og:title" content="Branco Lanches — O Sabor É Aqui | Tupã-SP" />
+  <meta property="og:description" content="Há mais de duas décadas, a Branco Lanches é o point de Tupã: lanches generosos, porções, batata recheada e ambiente família. Peça pelo Delivery Much." />
+  <meta property="og:image" content="https://www.brancolanches.com.br/img/Branco%202.jpg" />
+  <meta property="og:url" content="https://www.brancolanches.com.br/" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Branco Lanches — O Sabor É Aqui | Tupã-SP" />
+  <meta name="twitter:description" content="Há mais de duas décadas, a Branco Lanches é o point de Tupã: lanches generosos, porções, batata recheada e ambiente família." />
+  <meta name="twitter:image" content="https://www.brancolanches.com.br/img/Branco%202.jpg" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400;1,9..144,500&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+
+  <!-- Dados estruturados — SEO local (Google Maps / Rich Results) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FastFoodRestaurant",
+    "name": "Branco Lanches",
+    "image": "https://www.brancolanches.com.br/img/Branco%202.jpg",
+    "servesCuisine": ["Lanches", "Hambúrguer", "Porções"],
+    "priceRange": "$$",
+    "telephone": "+551434963666",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Rua Ubirajaras, 170",
+      "addressLocality": "Tupã",
+      "addressRegion": "SP",
+      "postalCode": "17605-080",
+      "addressCountry": "BR"
+    },
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.4",
+      "reviewCount": "20000"
+    },
+    "url": "https://www.brancolanches.com.br/",
+    "sameAs": ["https://www.facebook.com/brancolanchestupa/"],
+    "menu": "https://www.deliverymuch.com.br/inicio/lista-lojas/tupa-sp/branco-lanches-8xxdo"
+  }
+  </script>
+</head>
+<body>
+
+  <a href="#inicio" class="skip-link">Pular para o conteúdo</a>
+
+  <!-- ============ VÍDEO DE FUNDO (parallax fixo) ============ -->
+  <video class="video-bg" autoplay muted loop playsinline preload="none" poster="img/hero.jpg" aria-hidden="true">
+    <source src="video/15102399_1080_1920_30fps.mp4" type="video/mp4" media="(min-width: 701px)" />
+  </video>
+  <div class="video-overlay" aria-hidden="true"></div>
+
+  <!-- ============ HEADER ============ -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#inicio" class="logo logo--brand">
+        <span class="logo__mark"><img src="img/Logomarca.jpg" alt="Logomarca Branco Lanches" /></span>
+        Branco<span>Lanches</span>
+      </a>
+
+      <nav class="nav" id="nav">
+        <a href="#inicio">Início</a>
+        <a href="#historia">Nossa História</a>
+        <a href="#cardapio">Cardápio</a>
+        <a href="#diferenciais">Por que a Branco</a>
+        <a href="#localizacao">Localização</a>
+      </nav>
+
+      <a href="https://www.deliverymuch.com.br/inicio/lista-lojas/tupa-sp/branco-lanches-8xxdo" class="btn btn--primary header__cta" target="_blank" rel="noopener">
+        Peça Agora
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Abrir menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="inicio">
+    <div class="hero__glow" aria-hidden="true"></div>
+    <div class="container hero__inner">
+      <span class="badge badge--outline reveal">Tradição de Tupã desde sempre</span>
+
+      <h1 class="hero__title reveal reveal--delay">O SABOR<br /><em>É&nbsp;AQUI.</em></h1>
+
+      <p class="hero__text reveal reveal--delay">
+        Há mais de duas décadas, a Branco Lanches faz parte da história de Tupã.
+        Aqui, cada lanche é preparado com ingredientes selecionados, sabor de verdade
+        e aquele cuidado que só quem ama o que faz consegue entregar. Um lugar para
+        reunir amigos, criar memórias em família e viver momentos que atravessam
+        gerações. Porque tradição não se explica. Se sente em cada mordida.
+      </p>
+
+      <div class="hero__actions reveal reveal--delay">
+        <a href="#cardapio" class="btn btn--ghost">Ver Cardápio</a>
+      </div>
+
+      <div class="hero__proof reveal reveal--delay">
+        <div class="stars" aria-label="Nota 4.4 de 5">★★★★★</div>
+        <p><strong>4.4</strong> no Google · mais de <strong>20 mil</strong> pessoas já passaram por aqui</p>
+      </div>
+
+      <div class="hero__chips reveal reveal--delay">
+        <div class="hero__chip">
+          <span class="hero__chip-label">Aberto até tarde</span>
+          <span class="hero__chip-value">A salvação do fim de rolê</span>
+        </div>
+        <div class="hero__chip">
+          <span class="hero__chip-label">Delivery em Tupã</span>
+          <span class="hero__chip-value">Quentinho na sua casa</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ COMO PEDIR ============ -->
+  <section class="section pedir" id="pedir">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Do jeito que você preferir</span>
+        <h2>Peça do seu <em>jeito</em></h2>
+      </div>
+      <div class="pedir__grid">
+        <div class="pedir__card reveal">
+          <h3>Consuma no Local</h3>
+          <p>Mesas e ambiente pra família toda, direto na Rua Ubirajaras, 170 — Centro, Tupã-SP.</p>
+        </div>
+        <div class="pedir__card reveal">
+          <h3>Peça por Telefone</h3>
+          <p>Ligue e faça seu pedido diretamente com a gente: <a href="tel:+551434963666">(14) 3496-3666</a></p>
+        </div>
+        <div class="pedir__card pedir__card--highlight reveal">
+          <h3>Peça pelo Delivery Much</h3>
+          <p>Monte seu pedido completo pelo app e acompanhe a entrega até a sua casa.</p>
+          <a href="https://www.deliverymuch.com.br/inicio/lista-lojas/tupa-sp/branco-lanches-8xxdo" class="btn btn--gold" target="_blank" rel="noopener">Pedir no Delivery Much →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ NOSSA HISTÓRIA ============ -->
+  <section class="section historia" id="historia">
+    <div class="container historia__grid">
+      <div class="historia__media reveal">
+        <figure class="historia__slideshow" data-interval="3000">
+          <img src="img/Branco 1.jpg" alt="Fachada da Branco Lanches iluminada à noite" class="is-active" />
+          <img src="img/Branco 5.jpg" alt="Fachada e área externa da Branco Lanches durante o dia" />
+        </figure>
+        <div class="historia__seal">
+          <span class="historia__seal-number">20<sup>+</sup></span>
+          <span class="historia__seal-label">Anos de sabor<br/>em Tupã</span>
+        </div>
+      </div>
+
+      <div class="historia__content reveal reveal--delay">
+        <span class="eyebrow">Nossa História</span>
+        <h2>Uma tradição que Tupã <em>carrega no coração</em></h2>
+        <p>
+          A Branco Lanches não é só mais uma lanchonete — é parte da história de quem
+          cresceu em Tupã. Tem gente que vem aqui desde a juventude e, mesmo morando
+          longe hoje, faz questão de passar na Branco assim que volta pra cidade, só
+          pra matar a saudade do lanche.
+        </p>
+        <p>
+          Nascemos do jeito simples: pão, recheio de verdade e vontade de fazer
+          bem-feito. Esse espírito continua o mesmo até hoje — seja no jantar em
+          família ou naquela madrugada depois do rolê.
+        </p>
+        <ul class="historia__points">
+          <li><span aria-hidden="true">—</span> Ingredientes frescos, preparo na hora</li>
+          <li><span aria-hidden="true">—</span> Porções generosas, preço justo</li>
+          <li><span aria-hidden="true">—</span> Ambiente pra família toda</li>
+          <li><span aria-hidden="true">—</span> Delivery rápido em toda Tupã</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CARDÁPIO ============ -->
+  <section class="section cardapio" id="cardapio">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">O que você vai encontrar</span>
+        <h2>Explore nosso <em>Cardápio</em></h2>
+        <p>Um gostinho de cada categoria. Pelo cardápio completo, é só pedir no Delivery Much.</p>
+      </div>
+
+      <div class="menu-cards reveal">
+        <div class="menu-card">
+          <h3>Lanches</h3>
+          <p>Cheese Burguer, Cheese Bacon, Especial com Galinha, Filézinho, Bruttus Especial e muito mais.</p>
+        </div>
+        <div class="menu-card">
+          <h3>Porções</h3>
+          <p>Fritas, Fritas com Bacon, Torresmo, Isca de Frango, Picanha, Panceta.</p>
+        </div>
+        <div class="menu-card">
+          <h3>Beirutes</h3>
+          <p>Beirute de Calabresa, Beirute de Frango, Beirute Especial.</p>
+        </div>
+        <div class="menu-card">
+          <h3>Batata Recheada</h3>
+          <p>Carne Seca, Filé Mignon, Filé de Frango, Presunto e Queijo.</p>
+        </div>
+        <div class="menu-card">
+          <h3>Cachorro Quente</h3>
+          <p>Bulldog, Pit Bull, Billy Dog Especial.</p>
+        </div>
+        <div class="menu-card">
+          <h3>Bebidas &amp; Doces</h3>
+          <p>Sucos naturais, refrigerantes, cervejas geladas, drinks e trufas.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ DIFERENCIAIS ============ -->
+  <section class="section diferenciais" id="diferenciais">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Por que a Branco</span>
+        <h2>Por que Tupã <em>escolhe a Branco</em></h2>
+      </div>
+      <div class="diferenciais__grid">
+        <div class="feature reveal">
+          <span class="feature__num">01</span>
+          <h3>Tamanho de dar gosto</h3>
+          <p>Aqui ninguém sai com fome. Lanches e porções conhecidos pelo tamanho generoso.</p>
+        </div>
+        <div class="feature reveal">
+          <span class="feature__num">02</span>
+          <h3>Espaço pra todo mundo</h3>
+          <p>Ambiente aconchegante pensado pra família toda — do jantar em grupo ao rolê entre amigos.</p>
+        </div>
+        <div class="feature reveal">
+          <span class="feature__num">03</span>
+          <h3>Mais de 20 anos de sabor</h3>
+          <p>Não é modinha. É tradição comprovada por gerações de tupãenses.</p>
+        </div>
+        <div class="feature reveal">
+          <span class="feature__num">04</span>
+          <h3>Peça onde estiver</h3>
+          <p>No salão, pra viagem ou no conforto do seu sofá — a Branco chega até você.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ GALERIA ============ -->
+  <section class="section galeria" id="galeria">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Festival visual</span>
+        <h2>Um gostinho do que <em>te espera</em></h2>
+      </div>
+      <div class="galeria__grid reveal">
+        <figure><img src="img/Branco 2.jpg" alt="Lanche completo e suculento da Branco Lanches" loading="lazy" /></figure>
+        <figure><img src="img/Branco 3.jpg" alt="Clima de conversa boa até tarde, com lanches e bebidas geladas na mesa" loading="lazy" /></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ DEPOIMENTOS ============ -->
+  <section class="section depoimentos" id="depoimentos">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Quem já provou, conta</span>
+        <h2>O que dizem <em>nossos clientes</em></h2>
+      </div>
+      <div class="depoimentos__grid">
+        <blockquote class="quote reveal">
+          <div class="stars" aria-hidden="true">★★★★★</div>
+          <p>“Sou cliente desde a juventude. Mesmo morando fora, quando visito a cidade faço questão de vir matar a saudade do lanche.”</p>
+          <footer><strong>Cliente Branco Lanches</strong><span>Tupã-SP</span></footer>
+        </blockquote>
+        <blockquote class="quote reveal">
+          <div class="stars" aria-hidden="true">★★★★★</div>
+          <p>“Ambiente agradável, lanches ótimos e preço justo. É clássico de Tupã.”</p>
+          <footer><strong>Cliente Branco Lanches</strong><span>Tupã-SP</span></footer>
+        </blockquote>
+        <blockquote class="quote reveal">
+          <div class="stars" aria-hidden="true">★★★★★</div>
+          <p>“A salvação de todo fim de rolê. Sempre aberto, cardápio grande e o Brutus é imperdível.”</p>
+          <footer><strong>Cliente Branco Lanches</strong><span>Tupã-SP</span></footer>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ LOCALIZAÇÃO ============ -->
+  <section class="section localizacao" id="localizacao">
+    <div class="container localizacao__grid">
+      <div class="localizacao__content reveal">
+        <span class="eyebrow">Venha nos visitar</span>
+        <h2>No coração de <em>Tupã</em></h2>
+        <p>Prontos pra te receber a qualquer hora que bater a vontade.</p>
+        <ul class="localizacao__info">
+          <li>
+            <strong>Endereço</strong><span>Rua Ubirajaras, 170 — Centro, Tupã-SP</span>
+          </li>
+          <li>
+            <strong>Telefone</strong><span>(14) 3496-3666 · (14) 99646-2666</span>
+          </li>
+          <li>
+            <strong>Horário</strong><span>Todos os dias, do fim de tarde até tarde da noite<br/><small>* confirmar horário oficial antes de publicar</small></span>
+          </li>
+        </ul>
+        <div class="localizacao__actions">
+          <a href="https://www.google.com/maps/search/?api=1&query=Branco+Lanches+Rua+Ubirajaras+170+Tup%C3%A3+SP" class="btn btn--ghost" target="_blank" rel="noopener">Ver no Mapa</a>
+        </div>
+      </div>
+      <div class="localizacao__map reveal reveal--delay">
+        <iframe
+          title="Mapa — Branco Lanches, Rua Ubirajaras 170, Tupã-SP"
+          src="https://www.google.com/maps?q=Rua+Ubirajaras,+170,+Centro,+Tup%C3%A3+-+SP&output=embed"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          allowfullscreen></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CTA FINAL ============ -->
+  <section class="cta-final">
+    <div class="cta-final__glow" aria-hidden="true"></div>
+    <div class="container reveal">
+      <h2>Bateu a fome? <em>A Branco te espera.</em></h2>
+      <p>Peça agora e sinta por que, há mais de 20 anos, o sabor de Tupã tem nome.</p>
+      <a href="https://www.deliverymuch.com.br/inicio/lista-lojas/tupa-sp/branco-lanches-8xxdo" class="btn btn--primary btn--lg" target="_blank" rel="noopener">Peça Agora</a>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div>
+        <a href="#inicio" class="logo logo--brand">
+          <span class="logo__mark"><img src="img/Logomarca.jpg" alt="Logomarca Branco Lanches" /></span>
+          Branco<span>Lanches</span>
+        </a>
+        <p class="footer__tagline">O Sabor É Aqui.<br/>Tradição de Tupã, feita com capricho todos os dias.</p>
+        <div class="footer__social">
+          <a href="https://www.facebook.com/brancolanchestupa/" target="_blank" rel="noopener" aria-label="Facebook da Branco Lanches">f</a>
+        </div>
+      </div>
+      <div>
+        <h4>Contato</h4>
+        <p>Rua Ubirajaras, 170 — Centro<br/>Tupã-SP, 17605-080</p>
+        <p>(14) 3496-3666<br/>(14) 99646-2666</p>
+      </div>
+      <div>
+        <h4>Navegação</h4>
+        <nav class="footer__nav">
+          <a href="#historia">Nossa História</a>
+          <a href="#cardapio">Cardápio</a>
+          <a href="#diferenciais">Por que a Branco</a>
+          <a href="#localizacao">Localização</a>
+        </nav>
+      </div>
+    </div>
+    <div class="footer__bar">
+      <div class="container">
+        <p>© 2026 Branco Lanches. Todos os direitos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Botão flutuante WhatsApp (atendimento, não pedido) -->
+  <a href="https://wa.me/5514996462666" class="whats-float" target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+    <svg viewBox="0 0 32 32" width="26" height="26" fill="currentColor" aria-hidden="true"><path d="M16 .8C7.6.8.8 7.6.8 16c0 2.7.7 5.3 2 7.6L.8 31.2l7.8-2c2.2 1.2 4.7 1.9 7.4 1.9 8.4 0 15.2-6.8 15.2-15.1S24.4.8 16 .8zm0 27.6c-2.3 0-4.6-.6-6.5-1.8l-.5-.3-4.6 1.2 1.2-4.5-.3-.5c-1.3-2-1.9-4.3-1.9-6.6C3.4 9 9 3.4 16 3.4S28.6 9 28.6 16 23 28.4 16 28.4zm6.9-9.4c-.4-.2-2.2-1.1-2.6-1.2-.3-.1-.6-.2-.8.2-.2.4-.9 1.2-1.1 1.4-.2.2-.4.3-.8.1-.4-.2-1.6-.6-3-1.9-1.1-1-1.9-2.2-2.1-2.6-.2-.4 0-.6.2-.8l.6-.7c.2-.2.2-.4.4-.6.1-.2 0-.5 0-.7 0-.2-.8-2.1-1.2-2.8-.3-.7-.6-.6-.8-.6h-.7c-.2 0-.6.1-1 .5-.3.4-1.3 1.3-1.3 3.1s1.3 3.6 1.5 3.9c.2.2 2.6 4 6.3 5.6.9.4 1.6.6 2.1.8.9.3 1.7.2 2.3.1.7-.1 2.2-.9 2.5-1.8.3-.9.3-1.6.2-1.8-.1-.1-.3-.2-.7-.4z"/></svg>
+  </a>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
